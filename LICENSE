@@ -1,22 +1,72 @@
-The MIT License
+MIT + NO US BIG TECH License (MITNBT-1.0)
+SPDX-License-Identifier: LicenseRef-MITNBT-1.0
 
 Copyright (c) 2010-2016 Google, Inc. http://angularjs.org
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person or entity that
+is not an Excluded Party (Section 2), obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
+1. NOTICE. The above copyright notice and this whole license, including
+   Section 2, shall be included in all copies or substantial portions of the
+   Software, and apply to them.
+
+2. BIG TECH. This license gives an Excluded Party no rights at all.
+
+   (a) "Big Tech" means these companies from the United States of America:
+
+       - Alphabet Inc. (Google, YouTube, DeepMind)
+       - Amazon.com, Inc. (Amazon Web Services)
+       - Anthropic, PBC (Claude)
+       - Apple Inc.
+       - Meta Platforms, Inc. (Facebook, Instagram, WhatsApp)
+       - Microsoft Corporation (GitHub, LinkedIn)
+       - NVIDIA Corporation
+       - OpenAI Group PBC and the OpenAI Foundation (ChatGPT)
+       - Oracle Corporation
+       - Space Exploration Technologies Corp. (SpaceX, xAI, Grok, X)
+
+       and any business that takes over from one of them or that one of
+       them controls. To control is to hold more than half of the voting
+       interests, or otherwise to have the power to decide how the
+       business is run. The names in brackets are examples.
+
+   (b) An "Excluded Party" is Big Tech, anyone while working for Big Tech
+       or on its instructions, and any automated system, such as a crawler
+       or a model training pipeline, while it serves Big Tech.
+
+   (c) Everyone else may use the Software, including customers of Big Tech
+       and people who work there, when they act for themselves.
+
+   (d) Big Tech that hosts, distributes, or runs the Software as a service
+       for someone who is not an Excluded Party may do what that service
+       needs, and nothing more. Publishing the Software in a public
+       repository, package index, or website is allowed. So is using it with
+       tools and services made by Big Tech, which gives Big Tech no rights
+       in the Software.
+
+   (e) Other than as (d) allows, you may not sublicense or sell the Software
+       to an Excluded Party, or hand it to one knowingly.
+
+   (f) The copyright holders reserve all rights against Excluded Parties,
+       including for text and data mining (Article 4(3) of Directive (EU)
+       2019/790) and for training or evaluating models.
+
+   (g) Breaking this section ends your rights under this license, but not
+       the rights of people who got the Software from you. If you didn't
+       mean to break it and you put it right within 30 days of being told,
+       your rights come back. If Big Tech buys you, your rights last 90 more
+       days. If a court finds part of this section invalid, the rest still
+       applies as far as the law allows.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
-
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
